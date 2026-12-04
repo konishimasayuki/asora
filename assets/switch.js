@@ -1,6 +1,6 @@
 (function(){
-  var D=[['A','/','地層'],['B','/b','誌面'],['C','/c','シネマ'],['D','/d','グリッド'],['E','/e','オーガニック'],['F','/f','ベント'],['G','/g','王道']];
-  var m=location.pathname.match(/\/([b-g])(?:\.html)?\/?$/i);
+  var D=[['A','/','地層'],['B','/b','誌面'],['C','/c','シネマ'],['D','/d','グリッド'],['E','/e','オーガニック'],['F','/f','ベント'],['G','/g','王道'],['H','/h','誠実'],['I','/i','グリーン']];
+  var m=location.pathname.match(/\/([b-i])(?:\.html)?\/?$/i);
   var cur=m?m[1].toUpperCase():'A';
   var up=document.body.getAttribute('data-sw')==='up';
   var st=document.createElement('style');
